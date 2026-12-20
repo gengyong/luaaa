@@ -283,4 +283,4 @@ c++ -std=c++11 example.cpp -I/usr/include/lua5.4 -llua5.4 -lm -o example && ./ex
 
 ## 许可证
 
-MIT。详见 [LICENSE](LICENSE)。
+MIT + NO CLAUDE License（MITNC-1.0）。详见 [LICENSE](LICENSE)。

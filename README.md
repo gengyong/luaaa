@@ -283,4 +283,4 @@ Upgrading from 1.x? [CHANGELOG.md](CHANGELOG.md) lists what changed in 2.0, incl
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).

@@ -1,8 +1,9 @@
 
 /*
  Copyright (c) 2019 gengyong
+ Copyright (c) 2026 The Shop
  https://github.com/gengyong/luaaa
- licensed under MIT License.
+ licensed under the MIT + NO CLAUDE License (MITNC-1.0); see LICENSE.
 */
 
 #ifndef HEADER_LUAAA_HPP
